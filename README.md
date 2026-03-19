@@ -140,16 +140,26 @@ website_url       = "http://x.x.x.x"
 
 | Step | Screenshot |
 |---|---|
-| IAM User Created | ![IAM](screenshots/01_iam_user.png) |
-| AWS CLI Configured | ![CLI](screenshots/02_aws_cli.png) |
-| VS Code Project | ![VSCode](screenshots/03_vscode.png) |
-| terraform init | ![Init](screenshots/04_tf_init.png) |
-| terraform plan | ![Plan](screenshots/05_tf_plan.png) |
-| terraform apply | ![Apply](screenshots/06_tf_apply.png) |
-| EC2 Running | ![EC2](screenshots/07_ec2.png) |
-| VPC Dashboard | ![VPC](screenshots/08_vpc.png) |
-| Security Group | ![SG](screenshots/09_sg.png) |
-| Live Website | ![Website](screenshots/10_website.png) |
+| IAM User Created | !(<img width="2806" height="1674" alt="Pasted Graphic" src="https://github.com/user-attachments/assets/6601270a-9015-4af2-a8a9-bb5ebe7120c1" />
+) |
+| AWS CLI Configured | ![<img width="1680" height="282" alt="Pasted Graphic 1" src="https://github.com/user-attachments/assets/8d76df7a-0bea-4971-b256-72073e84561b" />
+) |
+| VS Code Project | !<img width="1914" height="1284" alt="Pasted Graphic 2" src="https://github.com/user-attachments/assets/6d0fbfe6-ee3f-4159-b1fa-aed7d2ba7fcc" />
+) |
+| terraform init | !<img width="1556" height="564" alt="Pasted Graphic 3" src="https://github.com/user-attachments/assets/7df56489-64fe-4147-81ca-4cea18ba5a33" />
+ |
+| terraform plan | !<img width="976" height="332" alt="Plan 8 to add," src="https://github.com/user-attachments/assets/9d55d5cc-7f48-4b59-a7c9-46f930581364" />
+ |
+| terraform apply | !<img width="986" height="326" alt="Pasted Graphic 5" src="https://github.com/user-attachments/assets/e179c0e9-9aee-44e2-a81f-f93dfb1a7958" />
+ |
+| EC2 Running | !<img width="3064" height="1446" alt="Pasted Graphic 6" src="https://github.com/user-attachments/assets/77e25406-df0a-401b-bebb-86735454d107" />
+ |
+| VPC Dashboard | !<img width="2882" height="1092" alt="Pasted Graphic 7" src="https://github.com/user-attachments/assets/ae473b8e-606d-426d-a565-8c824088d314" />
+ |
+| Security Group | !<img width="2914" height="894" alt="Pasted Graphic 8" src="https://github.com/user-attachments/assets/234a3d85-10cd-4b3f-8a87-cd530ed918c7" />
+ |
+| Live Website | !<img width="2928" height="1278" alt="Pasted Graphic 9" src="https://github.com/user-attachments/assets/ca867975-d166-45cc-9db6-025a17127a7b" />
+ |
 
 ---
 
